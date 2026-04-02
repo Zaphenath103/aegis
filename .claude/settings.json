@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest*)",
+      "Bash(python -m aegis*)",
+      "Bash(python -c*)",
+      "Bash(git *)",
+      "Bash(gh *)",
+      "Bash(vercel *)",
+      "Bash(pip install*)",
+      "Bash(pip list*)",
+      "Bash(ruff *)",
+      "Bash(mypy *)",
+      "Bash(ls*)",
+      "Bash(mkdir*)",
+      "Bash(cat*)",
+      "Bash(curl*)",
+      "Bash(nslookup*)",
+      "Bash(uvicorn*)",
+      "Bash(aegis *)"
+    ]
+  }
+}
